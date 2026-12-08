@@ -1,0 +1,18 @@
+hostname {{ name }}
+no ip domain-lookup
+ipv6 unicast-routing
+{% for iface in interfaces %}
+interface {{ iface.name }}
+ description {{ iface.description }}
+ ip address {{ iface.ipv4 }} {{ iface.mask }}
+ ipv6 address {{ iface.ipv6 }}/64
+ no shutdown
+ exit
+{% endfor %}
+{% for route in routes4 %}
+ip route {{ route.network }} {{ route.mask }} {{ route.next_hop }}
+{% endfor %}
+{% for route in routes6 %}
+ipv6 route {{ route.network }} {{ route.next_hop }}
+{% endfor %}
+end

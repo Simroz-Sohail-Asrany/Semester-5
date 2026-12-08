@@ -1,0 +1,7 @@
+organization,routes,loss_pct,protocol,runs,mean_echo_success_pct,stdev_echo_success_pct
+S,explicit,0,IPv4,3,100.0,0.0
+S,explicit,0,IPv6,3,100.0,0.0
+S,explicit,2,IPv4,3,96.29,3.21
+S,explicit,2,IPv6,3,93.52,3.2
+S,explicit,5,IPv4,3,86.11,5.56
+S,explicit,5,IPv6,3,87.96,1.61

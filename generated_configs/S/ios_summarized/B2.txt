@@ -1,0 +1,30 @@
+hostname B2
+no ip domain-lookup
+ipv6 unicast-routing
+interface GigabitEthernet0/0
+ description WAN2
+ ip address 192.168.0.126 255.255.255.252
+ ipv6 address 2001:db8:abcd:ff01::2/64
+ no shutdown
+ exit
+interface GigabitEthernet0/1
+ description WAN3
+ ip address 192.168.0.129 255.255.255.252
+ ipv6 address 2001:db8:abcd:ff02::1/64
+ no shutdown
+ exit
+interface GigabitEthernet0/2
+ description LAN-B2
+ ip address 192.168.0.97 255.255.255.240
+ ipv6 address 2001:db8:abcd:200::1/64
+ no shutdown
+ exit
+ip route 192.168.0.0 255.255.255.192 192.168.0.125
+ip route 192.168.0.64 255.255.255.224 192.168.0.125
+ip route 192.168.0.112 255.255.255.248 192.168.0.130
+ip route 192.168.0.120 255.255.255.252 192.168.0.125
+ipv6 route 2001:db8:abcd::/64 2001:db8:abcd:ff01::1
+ipv6 route 2001:db8:abcd:100::/64 2001:db8:abcd:ff01::1
+ipv6 route 2001:db8:abcd:300::/64 2001:db8:abcd:ff02::2
+ipv6 route 2001:db8:abcd:ff00::/64 2001:db8:abcd:ff01::1
+end

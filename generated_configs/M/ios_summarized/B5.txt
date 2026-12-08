@@ -1,0 +1,18 @@
+hostname B5
+no ip domain-lookup
+ipv6 unicast-routing
+interface GigabitEthernet0/0
+ description WAN5
+ ip address 172.16.1.74 255.255.255.252
+ ipv6 address 2001:db8:abce:ff04::2/64
+ no shutdown
+ exit
+interface GigabitEthernet0/2
+ description LAN-B5
+ ip address 172.16.1.49 255.255.255.248
+ ipv6 address 2001:db8:abce:500::1/64
+ no shutdown
+ exit
+ip route 0.0.0.0 0.0.0.0 172.16.1.73
+ipv6 route ::/0 2001:db8:abce:ff04::1
+end

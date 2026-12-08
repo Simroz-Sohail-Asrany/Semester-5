@@ -1,7 +1,0 @@
-{
-  "organization": "L",
-  "ipv4_block": "10.0.0.0/20",
-  "ipv6_block": "2001:db8:abcf::/48",
-  "growth": 20,
-  "sites": [{"name":"HQ","hosts":200},{"name":"B1","hosts":100},{"name":"B2","hosts":60},{"name":"B3","hosts":50},{"name":"B4","hosts":30},{"name":"B5","hosts":20},{"name":"B6","hosts":10},{"name":"B7","hosts":2}]
-}

@@ -1,0 +1,6 @@
+{
+ "organization":"S", "ipv4_block":"192.168.0.0/24",
+ "ipv6_block":"2001:db8:abcd::/48", "growth":20,
+ "sites":[{"name":"HQ","hosts":50},{"name":"B1","hosts":20},{"name":"B2","hosts":10},{"name":"B3","hosts":2}],
+ "manual_subnets":["192.168.0.0/26"]
+}

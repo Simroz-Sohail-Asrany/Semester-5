@@ -1,0 +1,273 @@
+{
+  "organization": "L",
+  "growth": 20,
+  "ipv4_block": "10.0.0.0/20",
+  "ipv6_block": "2001:db8:abcf::/48",
+  "sites": [
+    "HQ",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7"
+  ],
+  "networks": [
+    {
+      "name": "LAN-HQ",
+      "kind": "LAN",
+      "site": "HQ",
+      "hosts": 200,
+      "required": 241,
+      "ipv4_subnet": "10.0.0.0/24",
+      "ipv6_subnet": "2001:db8:abcf::/64",
+      "ipv4_addresses": {
+        "HQ": "10.0.0.1",
+        "PC-HQ": "10.0.0.2"
+      },
+      "ipv6_addresses": {
+        "HQ": "2001:db8:abcf::1",
+        "PC-HQ": "2001:db8:abcf::10"
+      }
+    },
+    {
+      "name": "LAN-B1",
+      "kind": "LAN",
+      "site": "B1",
+      "hosts": 100,
+      "required": 121,
+      "ipv4_subnet": "10.0.1.0/25",
+      "ipv6_subnet": "2001:db8:abcf:100::/64",
+      "ipv4_addresses": {
+        "B1": "10.0.1.1",
+        "PC-B1": "10.0.1.2"
+      },
+      "ipv6_addresses": {
+        "B1": "2001:db8:abcf:100::1",
+        "PC-B1": "2001:db8:abcf:100::10"
+      }
+    },
+    {
+      "name": "LAN-B2",
+      "kind": "LAN",
+      "site": "B2",
+      "hosts": 60,
+      "required": 73,
+      "ipv4_subnet": "10.0.1.128/25",
+      "ipv6_subnet": "2001:db8:abcf:200::/64",
+      "ipv4_addresses": {
+        "B2": "10.0.1.129",
+        "PC-B2": "10.0.1.130"
+      },
+      "ipv6_addresses": {
+        "B2": "2001:db8:abcf:200::1",
+        "PC-B2": "2001:db8:abcf:200::10"
+      }
+    },
+    {
+      "name": "LAN-B3",
+      "kind": "LAN",
+      "site": "B3",
+      "hosts": 50,
+      "required": 61,
+      "ipv4_subnet": "10.0.2.0/26",
+      "ipv6_subnet": "2001:db8:abcf:300::/64",
+      "ipv4_addresses": {
+        "B3": "10.0.2.1",
+        "PC-B3": "10.0.2.2"
+      },
+      "ipv6_addresses": {
+        "B3": "2001:db8:abcf:300::1",
+        "PC-B3": "2001:db8:abcf:300::10"
+      }
+    },
+    {
+      "name": "LAN-B4",
+      "kind": "LAN",
+      "site": "B4",
+      "hosts": 30,
+      "required": 37,
+      "ipv4_subnet": "10.0.2.64/26",
+      "ipv6_subnet": "2001:db8:abcf:400::/64",
+      "ipv4_addresses": {
+        "B4": "10.0.2.65",
+        "PC-B4": "10.0.2.66"
+      },
+      "ipv6_addresses": {
+        "B4": "2001:db8:abcf:400::1",
+        "PC-B4": "2001:db8:abcf:400::10"
+      }
+    },
+    {
+      "name": "LAN-B5",
+      "kind": "LAN",
+      "site": "B5",
+      "hosts": 20,
+      "required": 25,
+      "ipv4_subnet": "10.0.2.128/27",
+      "ipv6_subnet": "2001:db8:abcf:500::/64",
+      "ipv4_addresses": {
+        "B5": "10.0.2.129",
+        "PC-B5": "10.0.2.130"
+      },
+      "ipv6_addresses": {
+        "B5": "2001:db8:abcf:500::1",
+        "PC-B5": "2001:db8:abcf:500::10"
+      }
+    },
+    {
+      "name": "LAN-B6",
+      "kind": "LAN",
+      "site": "B6",
+      "hosts": 10,
+      "required": 13,
+      "ipv4_subnet": "10.0.2.160/28",
+      "ipv6_subnet": "2001:db8:abcf:600::/64",
+      "ipv4_addresses": {
+        "B6": "10.0.2.161",
+        "PC-B6": "10.0.2.162"
+      },
+      "ipv6_addresses": {
+        "B6": "2001:db8:abcf:600::1",
+        "PC-B6": "2001:db8:abcf:600::10"
+      }
+    },
+    {
+      "name": "LAN-B7",
+      "kind": "LAN",
+      "site": "B7",
+      "hosts": 2,
+      "required": 4,
+      "ipv4_subnet": "10.0.2.176/29",
+      "ipv6_subnet": "2001:db8:abcf:700::/64",
+      "ipv4_addresses": {
+        "B7": "10.0.2.177",
+        "PC-B7": "10.0.2.178"
+      },
+      "ipv6_addresses": {
+        "B7": "2001:db8:abcf:700::1",
+        "PC-B7": "2001:db8:abcf:700::10"
+      }
+    },
+    {
+      "name": "WAN1",
+      "kind": "WAN",
+      "left": "HQ",
+      "right": "B1",
+      "required": 2,
+      "ipv4_subnet": "10.0.2.184/30",
+      "ipv6_subnet": "2001:db8:abcf:ff00::/64",
+      "ipv4_addresses": {
+        "HQ": "10.0.2.185",
+        "B1": "10.0.2.186"
+      },
+      "ipv6_addresses": {
+        "HQ": "2001:db8:abcf:ff00::1",
+        "B1": "2001:db8:abcf:ff00::2"
+      }
+    },
+    {
+      "name": "WAN2",
+      "kind": "WAN",
+      "left": "B1",
+      "right": "B2",
+      "required": 2,
+      "ipv4_subnet": "10.0.2.188/30",
+      "ipv6_subnet": "2001:db8:abcf:ff01::/64",
+      "ipv4_addresses": {
+        "B1": "10.0.2.189",
+        "B2": "10.0.2.190"
+      },
+      "ipv6_addresses": {
+        "B1": "2001:db8:abcf:ff01::1",
+        "B2": "2001:db8:abcf:ff01::2"
+      }
+    },
+    {
+      "name": "WAN3",
+      "kind": "WAN",
+      "left": "B2",
+      "right": "B3",
+      "required": 2,
+      "ipv4_subnet": "10.0.2.192/30",
+      "ipv6_subnet": "2001:db8:abcf:ff02::/64",
+      "ipv4_addresses": {
+        "B2": "10.0.2.193",
+        "B3": "10.0.2.194"
+      },
+      "ipv6_addresses": {
+        "B2": "2001:db8:abcf:ff02::1",
+        "B3": "2001:db8:abcf:ff02::2"
+      }
+    },
+    {
+      "name": "WAN4",
+      "kind": "WAN",
+      "left": "B3",
+      "right": "B4",
+      "required": 2,
+      "ipv4_subnet": "10.0.2.196/30",
+      "ipv6_subnet": "2001:db8:abcf:ff03::/64",
+      "ipv4_addresses": {
+        "B3": "10.0.2.197",
+        "B4": "10.0.2.198"
+      },
+      "ipv6_addresses": {
+        "B3": "2001:db8:abcf:ff03::1",
+        "B4": "2001:db8:abcf:ff03::2"
+      }
+    },
+    {
+      "name": "WAN5",
+      "kind": "WAN",
+      "left": "B4",
+      "right": "B5",
+      "required": 2,
+      "ipv4_subnet": "10.0.2.200/30",
+      "ipv6_subnet": "2001:db8:abcf:ff04::/64",
+      "ipv4_addresses": {
+        "B4": "10.0.2.201",
+        "B5": "10.0.2.202"
+      },
+      "ipv6_addresses": {
+        "B4": "2001:db8:abcf:ff04::1",
+        "B5": "2001:db8:abcf:ff04::2"
+      }
+    },
+    {
+      "name": "WAN6",
+      "kind": "WAN",
+      "left": "B5",
+      "right": "B6",
+      "required": 2,
+      "ipv4_subnet": "10.0.2.204/30",
+      "ipv6_subnet": "2001:db8:abcf:ff05::/64",
+      "ipv4_addresses": {
+        "B5": "10.0.2.205",
+        "B6": "10.0.2.206"
+      },
+      "ipv6_addresses": {
+        "B5": "2001:db8:abcf:ff05::1",
+        "B6": "2001:db8:abcf:ff05::2"
+      }
+    },
+    {
+      "name": "WAN7",
+      "kind": "WAN",
+      "left": "B6",
+      "right": "B7",
+      "required": 2,
+      "ipv4_subnet": "10.0.2.208/30",
+      "ipv6_subnet": "2001:db8:abcf:ff06::/64",
+      "ipv4_addresses": {
+        "B6": "10.0.2.209",
+        "B7": "10.0.2.210"
+      },
+      "ipv6_addresses": {
+        "B6": "2001:db8:abcf:ff06::1",
+        "B7": "2001:db8:abcf:ff06::2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "organization": "S",
+  "subnets": 7,
+  "required": 109,
+  "vlsm_allocated": 132,
+  "vlsm_waste": 23,
+  "vlsm_utilization_pct": 82.58,
+  "fixed_allocated": 448,
+  "fixed_waste": 339,
+  "fixed_utilization_pct": 24.33,
+  "fixed_fits_block": false,
+  "allocation_ms_mean": 1.844,
+  "allocation_ms_stdev": 0.087,
+  "route_counts": {
+    "HQ": {
+      "ipv4_before": 5,
+      "ipv4_after": 2,
+      "ipv6_before": 5,
+      "ipv6_after": 5
+    },
+    "B1": {
+      "ipv4_before": 4,
+      "ipv4_after": 4,
+      "ipv6_before": 4,
+      "ipv6_after": 4
+    },
+    "B2": {
+      "ipv4_before": 4,
+      "ipv4_after": 4,
+      "ipv6_before": 4,
+      "ipv6_after": 4
+    },
+    "B3": {
+      "ipv4_before": 5,
+      "ipv4_after": 1,
+      "ipv6_before": 5,
+      "ipv6_after": 1
+    }
+  }
+}
